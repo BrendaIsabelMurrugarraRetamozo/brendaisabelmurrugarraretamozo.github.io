@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brenda Isabel Murrugarra Retamozo</title>
+  <meta name="description" content="Brenda Isabel Murrugarra Retamozo — Ph.D. Student in Anthropology at UNC Chapel Hill. Research on artificial intelligence, surveillance, privacy, personal data protection and the human rights of migrants.">
+  <meta property="og:title" content="Brenda Isabel Murrugarra Retamozo">
+  <meta property="og:description" content="Ph.D. Student in Anthropology at UNC Chapel Hill. Research on AI, surveillance, privacy and the human rights of migrants.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fbfaf7;
+      --text: #22201c;
+      --muted: #6b665d;
+      --line: #e4e0d7;
+      --accent: #2f5d8a;       /* azul Carolina oscuro; cámbialo si quieres */
+      --accent-soft: #e8eff6;
+      --serif: "Source Serif 4", Georgia, serif;
+      --sans: "Inter", system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: var(--serif); font-size: 18px; line-height: 1.65;
+    }
+    a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; }
+    a:hover { border-bottom-color: currentColor; }
+
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(251,250,247,.93); backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      max-width: 900px; margin: 0 auto; padding: 14px 24px;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      font-family: var(--sans); font-size: 14px;
+    }
+    .nav-name { font-weight: 600; color: var(--text); white-space: nowrap; }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; justify-content: flex-end; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--accent); border-bottom-color: transparent; }
+
+    main { max-width: 900px; margin: 0 auto; padding: 0 24px 80px; }
+
+    .hero {
+      display: grid; grid-template-columns: 220px 1fr; gap: 44px;
+      align-items: start; padding: 64px 0 48px; border-bottom: 1px solid var(--line);
+    }
+    .photo { width: 220px; height: 260px; border-radius: 6px; object-fit: cover; display: block; background: var(--accent-soft); }
+    .photo-fallback {
+      width: 220px; height: 260px; border-radius: 6px; background: var(--accent-soft);
+      color: var(--accent); font-size: 64px; display: none; align-items: center; justify-content: center;
+    }
+    h1 { font-size: 40px; line-height: 1.15; font-weight: 600; margin: 0 0 8px; letter-spacing: -.01em; }
+    .role { font-family: var(--sans); font-size: 15px; color: var(--muted); margin: 0 0 20px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; padding: 0; list-style: none; }
+    .tags li { font-family: var(--sans); font-size: 13px; background: var(--accent-soft); color: var(--accent); padding: 4px 10px; border-radius: 999px; }
+    .contact { font-family: var(--sans); font-size: 14px; display: flex; gap: 18px; flex-wrap: wrap; }
+
+    section { padding: 52px 0 8px; }
+    h2 { font-size: 28px; font-weight: 600; margin: 0 0 20px; padding-bottom: 8px; border-bottom: 2px solid var(--accent); display: inline-block; }
+    h3 { font-family: var(--sans); font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 36px 0 6px; }
+    h4 { font-family: var(--sans); font-size: 13px; font-weight: 500; color: var(--accent); margin: 18px 0 4px; }
+    .about p { margin: 0 0 16px; }
+
+    /* Publications */
+    ol.pubs { list-style: none; margin: 0; padding: 0; }
+    ol.pubs li { display: grid; grid-template-columns: 56px 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 17px; }
+    ol.pubs li:last-child { border-bottom: none; }
+    .year { font-family: var(--sans); font-size: 14px; color: var(--muted); padding-top: 3px; }
+    .title { font-weight: 600; }
+    .venue { font-style: italic; }
+    .new { font-family: var(--sans); font-size: 11px; font-weight: 600; color: #fff; background: var(--accent); border-radius: 3px; padding: 1px 6px; margin-left: 4px; vertical-align: 2px; }
+    .link { font-family: var(--sans); font-size: 13px; margin-left: 6px; white-space: nowrap; }
+
+    /* CV entries */
+    .entry { display: grid; grid-template-columns: 1fr auto; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .entry:last-child { border-bottom: none; }
+    .entry .org { font-weight: 600; }
+    .entry .date { font-family: var(--sans); font-size: 14px; color: var(--muted); white-space: nowrap; text-align: right; padding-top: 3px; }
+    .entry .desc { grid-column: 1 / -1; font-size: 16.5px; color: #3a3731; }
+    .entry .desc p { margin: 0; }
+    .entry ul { margin: 4px 0 0; padding-left: 20px; }
+
+    .video { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 10px 0 6px; border-radius: 6px; overflow: hidden; background: #000; }
+    .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .doc { width: 100%; height: 720px; border: 1px solid var(--line); border-radius: 6px; margin-top: 14px; background: #fff; }
+    .btn { display: inline-block; font-family: var(--sans); font-size: 14px; font-weight: 500; background: var(--accent); color: #fff; padding: 8px 16px; border-radius: 6px; border: none; }
+    .btn:hover { opacity: .9; border-bottom: none; }
+    details { margin-top: 18px; font-size: 16px; }
+    summary { cursor: pointer; font-family: var(--sans); font-size: 14px; color: var(--accent); font-weight: 500; }
+    details ul { padding-left: 20px; }
+    footer { max-width: 900px; margin: 0 auto; padding: 24px; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 13px; color: var(--muted); }
+
+    @media (max-width: 720px) {
+      body { font-size: 17px; }
+      .nav-inner { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .nav-links { justify-content: flex-start; gap: 12px; }
+      .hero { grid-template-columns: 1fr; gap: 24px; padding-top: 40px; }
+      .photo, .photo-fallback { width: 160px; height: 190px; }
+      h1 { font-size: 32px; }
+      ol.pubs li { grid-template-columns: 1fr; gap: 2px; }
+      .entry { grid-template-columns: 1fr; }
+      .entry .date { text-align: left; padding-top: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-name" href="#top">B. I. Murrugarra Retamozo</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#publications">Publications</a>
+      <a href="#talks">Talks</a>
+      <a href="#awards">Awards</a>
+      <a href="#experience">Experience</a>
+      <a href="#service">Service</a>
+      <a href="#press">Press</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+
+  <header class="hero">
+    <div>
+      <!-- Sube tu foto al repositorio con el nombre "foto.jpg" (junto a este archivo) -->
+      <img class="photo" src="foto.jpg" alt="Brenda Isabel Murrugarra Retamozo"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="photo-fallback" aria-hidden="true">BM</div>
+    </div>
+    <div>
+      <h1>Brenda Isabel Murrugarra Retamozo</h1>
+      <p class="role">Ph.D. Student in Anthropology · The University of North Carolina at Chapel Hill<br>Royster Society of Fellows · Mercatus Center Doctoral Fellow</p>
+      <ul class="tags">
+        <li>Artificial Intelligence</li>
+        <li>Surveillance &amp; Migration</li>
+        <li>Privacy &amp; Data Protection</li>
+        <li>Indigenous Languages &amp; Technology</li>
+        <li>Science and Technology Studies</li>
+      </ul>
+      <div class="contact">
+        <a href="https://scholar.google.com/citations?user=-GPLwLwAAAAJ&amp;hl=es">Google Scholar</a>
+        <a href="https://www.researchgate.net/profile/Brenda-Isabel-Murrugarra-Retamozo">ResearchGate</a>
+        <a href="https://orcid.org/0000-0001-5057-9768">ORCID</a>
+        <a href="cv.pdf">CV (PDF)</a>
+        <!-- Agrega más enlaces quitando los signos de comentario:
+        <a href="mailto:tu-correo@unc.edu">Email</a>
+        <a href="https://www.linkedin.com/in/XXXX">LinkedIn</a>
+        -->
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="about">
+    <h2>Welcome!</h2>
+    <p>Brenda Isabel Murrugarra Retamozo is a Ph.D. Student in Anthropology at <a href="https://www.unc.edu/">The University of North Carolina at Chapel Hill</a>, where she is a William Neal Reynolds Fellow of the Royster Society of Fellows and a Graduate Teaching Assistant in Anthropology. She is also a 2026–2027 doctoral fellow of the <a href="https://www.mercatus.org/">Mercatus Center at George Mason University</a>, focusing on the societal implications of artificial intelligence and surveillance technologies for privacy.</p>
+    <p>She holds a Law Degree (graduated first in her class) and a Master's Degree in Public Administration (Magna Cum Laude) from <a href="https://www.ucv.edu.pe/">Universidad César Vallejo</a>. She is a multidisciplinary researcher from Peru with a strong interest in Internet-related topics and technologies, adopting a human-centered approach.</p>
+    <p>Her research focuses on artificial intelligence, surveillance, and the human rights of Latin American migrants; personal data protection and privacy; and the use of AI to preserve Indigenous languages such as Quechua. With her passion for research, she advocates for equitable Internet access to marginalized communities through an educational and inclusive method.</p>
+    <p>She has been a Mentor at the <a href="https://paragonfellowship.org/">Paragon Policy Fellowship</a>, a Fellow of the <a href="https://www.irex.org/program/community-engagement-exchange-program-application-information">Community Engagement Exchange Program</a> (a U.S. Department of State program), a Fellow at <a href="https://dsroi.creaworld.org/">CREA's Disability, Sexuality, and Rights Online Institute</a>, and a Research Fellow at the <a href="https://www.lacnic.net/7213/1/lacnic/">Latin American and Caribbean Internet Addresses Registry (LACNIC)</a>.</p>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="entry">
+      <span class="org">University of North Carolina at Chapel Hill</span><span class="date">Aug 2025 – Present</span>
+      <div class="desc"><p>Ph.D. Student in Anthropology · M.A. in Anthropology (in progress; expected Spring 2027)</p></div>
+    </div>
+    <div class="entry">
+      <span class="org">Universidad César Vallejo — Public Administration</span><span class="date">2022 – 2023</span>
+      <div class="desc"><p>Master's Degree in Public Administration (MPA). Master's Thesis Magna Cum Laude.</p></div>
+    </div>
+    <div class="entry">
+      <span class="org">Universidad César Vallejo — Law School</span><span class="date">2014 – 2020</span>
+      <div class="desc"><p>Law Degree, Bachelor of Laws. Graduated first in the class. Bachelor's Thesis with Mention of Excellence.</p></div>
+    </div>
+  </section>
+
+  <!-- ===================== PUBLICATIONS ===================== -->
+  <section id="publications">
+    <h2>Publications</h2>
+
+    <h3>Books</h3>
+    <h4>Science and Technology Studies (STS)</h4>
+    <ol class="pubs">
+      <li><span class="year">2026</span><span><span class="title">Digital Legibility: Artificial Intelligence, Surveillance, and the Human Rights of Migrants.</span> <span class="venue">COLEX.</span><span class="new">NEW</span></span></li>
+      <li><span class="year">2024</span><span><span class="title">Neurorights, Neurotechnologies, and Artificial Intelligence: Protection of Human Brain Activity</span> (Spanish). <span class="venue">COLEX.</span> <a class="link" href="https://www.colex.es/libros/neuroderechos-neurotecnologias-e-inteligencia-artificial-proteccion-actividad-cerebral-humana-7637">Link ↗</a></span></li>
+      <li><span class="year">2023</span><span><span class="title">Digital Violence Against Women and Girls: A Violation of Their Rights</span> (Spanish). <span class="venue">COLEX.</span> <a class="link" href="https://acortar.link/5UZL5f">Link ↗</a></span></li>
+      <li><span class="year">2022</span><span><span class="title">The Legal Treatment of Cloud Computing in Ibero-America and Peru: Personal Data Protection</span> (Spanish). <span class="venue">COLEX.</span> <a class="link" href="https://n9.cl/qndaw">Link ↗</a></span></li>
+    </ol>
+    <h4>Miscellaneous</h4>
+    <ol class="pubs">
+      <li><span class="year">2023</span><span><span class="title">Issues in Public Administration: Perspectives for the Development of the Peruvian State</span> (Spanish). <span class="venue">COLEX.</span> <a class="link" href="https://n9.cl/r48wl">Link ↗</a></span></li>
+      <li><span class="year">2021</span><span><span class="title">Principle of Orality in the Compensation for Arbitrary Dismissal in Peru</span> (Spanish). <span class="venue">COLEX.</span> <a class="link" href="https://www.colexopenaccess.com/libros/des-principio-oralidad-indemnizacion-despido-arbitrario-peru-2527">Link ↗</a></span></li>
+    </ol>
+
+    <h3>Peer-Reviewed Journal Articles</h3>
+    <h4>Science and Technology Studies (STS)</h4>
+    <ol class="pubs">
+      <li><span class="year">2026</span><span><span class="title">Artificial Intelligence for the Preservation of Native Languages: The Case of Quechua in Peru.</span> <span class="venue">Estudios de Traducción</span>, 16, 369–389.<span class="new">NEW</span> <a class="link" href="https://revistas.ucm.es/index.php/ESTR/article/view/105548">Link ↗</a></span></li>
+      <li><span class="year">2026</span><span><span class="title">Impact of Virtual Reality Technologies on Inclusive and Participatory Education.</span> <span class="venue">Revista Anduli</span>, (29), 167–191.<span class="new">NEW</span> <a class="link" href="https://doi.org/10.12795/anduli.2026.i29.08">DOI ↗</a></span></li>
+      <li><span class="year">2025</span><span><span class="title">Learning Foreign Languages with Artificial Intelligence-Based Apps: Perspectives of University Students.</span> <span class="venue">Waynarroque – Revista De Ciencias Sociales Aplicadas</span>, 4(2), 1–23. <a class="link" href="https://unaj.edu.pe/revistacientificawaynarroque/index.php/rcsaw/article/view/113/92">Link ↗</a></span></li>
+      <li><span class="year">2024</span><span><span class="title">Border Surveillance: Biometric Technologies and Personal Data in Latin American Migration.</span> <span class="venue">Epistemia</span>, 8(2), 1–16. <a class="link" href="https://doi.org/10.26495/erc.2820">DOI ↗</a></span></li>
+      <li><span class="year">2024</span><span><span class="title">ICT and Artificial Intelligence in the Learning of Students with ASD: Systematic Review.</span> <span class="venue">INGENIERÍA: Ciencia, Tecnología e Innovación</span>, 11(1), 225–240. <a class="link" href="https://revistas.uss.edu.pe/index.php/ING/article/view/2804/3096">Link ↗</a></span></li>
+      <li><span class="year">2024</span><span><span class="title">ICT Use and Digital Skills of Workers in Private Companies in Northern Lima, 2022.</span> <span class="venue">EDMETIC</span>, 13(2), 1–22. <a class="link" href="https://doi.org/10.21071/edmetic.v13i2.15842">DOI ↗</a></span></li>
+      <li><span class="year">2024</span><span><span class="title">Artificial Intelligence and Privacy on the Internet: Threats to Users' Personal Data.</span> <span class="venue">Revista Científica Multidisciplinaria Ogma</span>, 3(2), 30–48. <a class="link" href="https://doi.org/10.69516/9dp8ap45">DOI ↗</a></span></li>
+      <li><span class="year">2024</span><span><span class="title">Promoting Accessibility for People with Disabilities through ICT: Educational Perspectives.</span> <span class="venue">Epistemia</span>, 8(1), 41–51. <a class="link" href="https://doi.org/10.26495/re.v8i1.2691">DOI ↗</a></span></li>
+      <li><span class="year">2023</span><span><span class="title">Implementation of ICT in Quechua for Quechua-speaking Students in Rural Peru.</span> <span class="venue">TZHOECOEN</span>, 15(2), 55–67. <a class="link" href="https://doi.org/10.26495/tzh.v15i2.2590">DOI ↗</a></span></li>
+    </ol>
+    <h4>Miscellaneous</h4>
+    <ol class="pubs">
+      <li><span class="year">2024</span><span><span class="title">History of the Constitutionalization of Peruvian Labor Law: The Path Followed by the 1979 and 1993 Constitutions.</span> <span class="venue">Revista de Estudios Jurídico Laborales y de Seguridad Social (REJLSS)</span>, (8), 210–234. <a class="link" href="https://doi.org/10.24310/rejlss8202417894">DOI ↗</a></span></li>
+      <li><span class="year">2021</span><span><span class="title">The Principle of Orality and Its Impact on the Process of Compensation for Arbitrary Dismissal in Private Companies of San Isidro in 2019.</span> <span class="venue">International and Comparative Review of Labor Relations and Employment Law</span>, (3), 232–280. <a class="link" href="https://ejcls.adapt.it/index.php/rlde_adapt/article/view/1045">Link ↗</a></span></li>
+    </ol>
+
+    <h3>Thesis</h3>
+    <ol class="pubs">
+      <li><span class="year">2023</span><span><span class="title">Use of ICTs and their Relationship with Government Procurement in a District Municipality of Northern Lima, 2022</span> (Spanish). <span class="venue">[Master's Thesis, Universidad César Vallejo].</span> <a class="link" href="https://repositorio.ucv.edu.pe/handle/20.500.12692/121338">Link ↗</a></span></li>
+    </ol>
+
+    <h3>Website Articles</h3>
+    <h4>Science and Technology Studies (STS)</h4>
+    <ol class="pubs">
+      <li><span class="year">2026</span><span><span class="title">From Stories to Data: How AI Constructs the Algorithmic Memory of Latin American Migrants.</span> <span class="venue">Lo Nuestro.</span><span class="new">NEW</span></span></li>
+      <li><span class="year">2022</span><span><span class="title">Digital Gender-Based Violence in Peru: A Violation of Women's Rights.</span> <span class="venue">Human Rights Pulse.</span> <a class="link" href="https://n9.cl/zjlz9">Link ↗</a></span></li>
+      <li><span class="year">2021</span><span><span class="title">About E-commerce, Cloud Computing, and Streaming Service: What does the Peruvian Legislation Say?</span> (Spanish). <span class="venue">IUS 360°.</span> <a class="link" href="https://n9.cl/c60gb">Link ↗</a></span></li>
+      <li><span class="year">2019</span><span><span class="title">The Right to be Forgotten on the Internet: Perspectives from the Personal Data Protection Act and the Google Cases</span> (Spanish). <span class="venue">IUS 360°.</span> <a class="link" href="https://ius360.com/el-derecho-al-olvido-en-internet-perspectivas-partir-de-la-de-proteccion-de-datos-personales-y-los-casos-de-google/">Link ↗</a></span></li>
+    </ol>
+    <h4>Miscellaneous</h4>
+    <ol class="pubs">
+      <li><span class="year">2022</span><span><span class="title">State Management Modernization Process</span> (Spanish). <span class="venue">IUS 360°.</span> <a class="link" href="https://n9.cl/q4x00">Link ↗</a></span></li>
+      <li><span class="year">2022</span><span><span class="title">The Latent Possibility of Class Arbitration</span> (Spanish). <span class="venue">IUS 360°.</span> <a class="link" href="https://ius360.com/la-posibilidad-latente-del-arbitraje-de-clase-brenda-isabel-murrugarra-retamozo/">Link ↗</a></span></li>
+      <li><span class="year">2022</span><span><span class="title">When in Doubt, Disclosure is Best: An Essential Duty of Arbitrators</span> (Spanish). <span class="venue">IUS 360°.</span> <a class="link" href="https://ius360.com/ante-la-duda-lo-mejor-es-revelar-un-deber-esencial-de-los-arbitros-brenda-murrugarra/">Link ↗</a></span></li>
+      <li><span class="year">2020</span><span><span class="title">The Relationship between People and the Law: The Person as the Axis and Center of the Law</span> (Spanish). <span class="venue">IUS 360°.</span> <a class="link" href="https://ius360.com/la-relacion-entre-personas-y-el-derecho-la-persona-como-eje-y-centro-del-derecho-brenda-murrugarra/">Link ↗</a></span></li>
+      <li><span class="year">2020</span><span><span class="title">Control of Conventionality: Necessity of its Application by the Judges of the Member Countries of the ACHR</span> (Spanish). <span class="venue">IUS 360°.</span> <a class="link" href="https://ius360.com/control-de-convencionalidad-necesidad-de-su-aplicacion-por-parte-de-los-jueces-de-los-paises-miembros-de-la-cadh/">Link ↗</a></span></li>
+      <li><span class="year">2020</span><span><span class="title">The Necessary Modification of the Labor Regime for Domestic Workers in Peru: A Pending Task Following the Ratification of ILO Convention N° 189</span> (Spanish). <span class="venue">IUS 360°.</span> <a class="link" href="https://ius360.com/33481-2/">Link ↗</a></span></li>
+      <li><span class="year">2019</span><span><span class="title">Equal Opportunities and Equal Treatment Between Men and Women in the Labor Field? A Brief Review of ILO Conventions and Current Peruvian Legislation on the Subject</span> (Spanish). <span class="venue">IUS 360°.</span> <a class="link" href="https://ius360.com/igualdad-de-oportunidades-y-de-trato-entre-varones-y-mujeres-en-el-campo-laboral-una-breve-revision-los-convenios-de-la-oit-y-la-legislacion-peruana-vigente-sobre-la-materia/">Link ↗</a></span></li>
+    </ol>
+  </section>
+
+  <!-- ===================== TALKS ===================== -->
+  <section id="talks">
+    <h2>Conference Presentations &amp; Invited Talks</h2>
+    <div class="entry">
+      <span class="org">Royster Global Conference 2026: Time: After / Before / Now — UNC–Chapel Hill</span><span class="date">Aug 2026</span>
+      <div class="desc"><p>Paper: “Artificial Intelligence, Surveillance, and Racialization in the Migration Context: Perspectives of Lawyers in Latin America and Spain.” Also panelist, roundtable “Time Now in Higher Education.”</p></div>
+    </div>
+    <div class="entry">
+      <span class="org">Universidad Autónoma del Estado de México (UAEM), Centro Universitario Atlacomulco</span><span class="date">May 2026</span>
+      <div class="desc"><p>Invited lecture (remote): “Algorithmic Surveillance, Artificial Intelligence, and the Human Rights of Latin American Migrants: Legal Implications, Risks, and Regulatory Challenges.”</p></div>
+    </div>
+    <div class="entry">
+      <span class="org">28th Annual Graduate Student Recognition Celebration — UNC–Chapel Hill</span><span class="date">Apr 2026</span>
+      <div class="desc"><p>Poster: “Artificial Intelligence for the Preservation of Native Languages: The Case of Quechua in Peru.”</p></div>
+    </div>
+    <div class="entry">
+      <span class="org">Royster Global Conference 2025 — UNC–Chapel Hill</span><span class="date">Oct 2025</span>
+      <div class="desc"><p>Paper: “Impact of Virtual Reality Technologies on Inclusive and Participatory Education: Systematic Review.”</p></div>
+    </div>
+    <div class="entry">
+      <span class="org">Paragon Policy Fellowship — Fall Cohort Speaker Series</span><span class="date">Oct 2025</span>
+      <div class="desc"><p>Invited talk (remote) on power, equity, and the future of ethical technology.</p></div>
+    </div>
+    <div class="entry">
+      <span class="org">Internet Governance Forum (IGF) – Paraguay 2025</span><span class="date">Oct 2025</span>
+      <div class="desc"><p>Panel: Universal Access &amp; Digital Rights. Paper: “Artificial Intelligence for the Preservation of Native Languages: The Case of Quechua in Peru.”</p></div>
+    </div>
+  </section>
+
+  <!-- ===================== AWARDS ===================== -->
+  <section id="awards">
+    <h2>Fellowships, Awards &amp; Funding</h2>
+    <div class="entry"><span class="org">Mercatus Center at George Mason University — Doctoral Fellowship</span><span class="date">2026 – 2027</span>
+      <div class="desc"><p>Fellowship in Applying Mainline Political Economy, focused on the societal implications of AI and surveillance technologies for privacy.</p></div></div>
+    <div class="entry"><span class="org">INSITE Latin America and the Caribbean, UNC — Mellon Challenge: Graduate Research &amp; Study Award</span><span class="date">Apr 2026</span>
+      <div class="desc"><p>Funded field visit to Durham City Hall on language access for Latin American migrants.</p></div></div>
+    <div class="entry"><span class="org">Department of Anthropology, UNC — Harriet J. Kupferer Graduate Exploratory Summer Research Award</span><span class="date">Mar 2026</span>
+      <div class="desc"><p>Competitive award supporting dissertation preparation and exploratory summer research.</p></div></div>
+    <div class="entry"><span class="org">The Royster Society of Fellows, UNC — William Neal Reynolds Fellowship</span><span class="date">2025 – Present</span>
+      <div class="desc"><p>Highly competitive, multi-year fellowship supporting doctoral scholars.</p></div></div>
+    <div class="entry"><span class="org">All Tech Is Human — Responsible Tech Mentorship Program</span><span class="date">2025</span></div>
+    <div class="entry"><span class="org">LACNIC — Research Grant</span><span class="date">Jul 2024</span>
+      <div class="desc"><p>Grant to conduct ethnographic research on the application of AI to Quechua, an Indigenous language.</p></div></div>
+    <div class="entry"><span class="org">CREA's Disability, Sexuality and Rights Online Institute — Scholarship</span><span class="date">Sep 2023</span></div>
+    <div class="entry"><span class="org">Master's Thesis with Magna Cum Laude Mention and Publication</span><span class="date">Aug 2023</span></div>
+    <div class="entry"><span class="org">CEDIDH (Chile) — Scholarship, Education and International Human Rights Law</span><span class="date">Apr 2023</span>
+      <div class="desc"><p>Selected from among 500 applicants.</p></div></div>
+    <div class="entry"><span class="org">Community Engagement Exchange Program — U.S. Department of State Fellowship</span><span class="date">Jun 2022</span>
+      <div class="desc"><p>Community leader in open and participatory government; selected from among 6,300 applicants.</p></div></div>
+    <div class="entry"><span class="org">Recognition of Intellectual Property — Universidad César Vallejo</span><span class="date">Mar 2022</span></div>
+    <div class="entry"><span class="org">First Place, Specialization Program in Arbitration in State Contracting — ESAN</span><span class="date">Jan 2022</span></div>
+    <div class="entry"><span class="org">Graduated First in the Class — César Vallejo Law School</span><span class="date">Aug 2020</span></div>
+    <div class="entry"><span class="org">Bachelor's Thesis with Mention of Excellence</span><span class="date">Jul 2020</span></div>
+    <div class="entry"><span class="org">Winner, I Forum of Critical Analysis on the Jurisprudential Lines of the Constitutional Tribunal — UNMSM</span><span class="date">Nov 2018</span></div>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <h3>Research</h3>
+    <div class="entry"><span class="org">LACNIC — Research Fellow</span><span class="date">Jul – Sep 2024</span>
+      <div class="desc"><p>Ethnographic research on how Quechua and non-Quechua speakers engage with AI to preserve the language.</p></div></div>
+    <div class="entry"><span class="org">Carbon10B X Perú S.A. — Director and Researcher</span><span class="date">2023 – 2024</span>
+      <div class="desc"><p>Reports on AI in law, large language models in the legal profession, technology innovation management, and cybersecurity.</p></div></div>
+    <div class="entry"><span class="org">Richterion Perú S.A. — Director and Researcher</span><span class="date">2022 – 2024</span>
+      <div class="desc"><p>Reports on the processing of personal data by video surveillance systems in Peru and their implications for security and privacy.</p></div></div>
+    <div class="entry"><span class="org">Localization Lab, New York — Research Fellow</span><span class="date">Apr – Jul 2023</span>
+      <div class="desc"><p>Ethnographic research on technologies used to surveil migrants and asylum seekers, and on ICTs in Quechua for Quechua-speaking students.</p></div></div>
+
+    <h3>Teaching</h3>
+    <div class="entry"><span class="org">UNC–Chapel Hill — Graduate Teaching Assistant in Anthropology</span><span class="date">Aug 2026 – Present</span>
+      <div class="desc"><p>ANTH 145: Introduction to World Prehistory (Fall 2026).</p></div></div>
+    <div class="entry"><span class="org">Universidad Tecnológica del Perú — Professor</span><span class="date">Mar – Jul 2025</span>
+      <div class="desc"><p>International Trade Law, Communication Law, and Tax and Financial Law.</p></div></div>
+
+    <h3>Law and Tech Policy</h3>
+    <div class="entry"><span class="org">Marroquín &amp; Merino International Lawyers and Political Advisors — Legal Counsel</span><span class="date">2020 – 2023</span>
+      <div class="desc"><p>Personal data bank registration, privacy and information security policies, compliance, and ARCO rights procedures.</p></div></div>
+    <div class="entry"><span class="org">Motorola Solutions Perú S.A. — External Legal Counsel</span><span class="date">2020 – 2023</span>
+      <div class="desc"><p>Adaptation to Peru's Personal Data Protection Law; telecommunications corporate matters.</p></div></div>
+    <div class="entry"><span class="org">Black &amp; Decker del Perú S.A. — External Legal Counsel</span><span class="date">2020 – 2023</span></div>
+    <div class="entry"><span class="org">Mega Travel Operadora del Perú — Legal Representative</span><span class="date">2021 – 2023</span></div>
+  </section>
+
+  <!-- ===================== SERVICE ===================== -->
+  <section id="service">
+    <h2>Service &amp; Community</h2>
+    <div class="entry"><span class="org">Peer Reviewer</span><span class="date">Oct 2025 – Present</span>
+      <div class="desc"><ul>
+        <li><em>The Journal of Latin American and Caribbean Anthropology</em> (American Anthropological Association)</li>
+        <li><em>Diálogo Andino. Revista de Historia, Geografía y Cultura</em> (Universidad de Tarapacá)</li>
+        <li><em>Revista de Investigación en Logopedia</em> (Universidad Complutense de Madrid, et al.)</li>
+        <li><em>Revista HArtes</em> (Universidad Autónoma de Querétaro)</li>
+      </ul></div></div>
+    <div class="entry"><span class="org">Community Engagement Exchange Program — Participant Selection Committee</span><span class="date">2024, 2025</span></div>
+    <div class="entry"><span class="org">Paragon Policy Fellowship — Mentor</span><span class="date">Jul 2025</span>
+      <div class="desc"><p>Guided U.S. college students in tech policy, AI governance, data protection, and privacy.</p></div></div>
+    <div class="entry"><span class="org">Memberships</span><span class="date"></span>
+      <div class="desc"><p>Alumni Alliances · Exchange Alumni · Lima Bar Association</p></div></div>
+    <div class="entry"><span class="org">Languages</span><span class="date"></span>
+      <div class="desc"><p>Spanish (native) · English (advanced) · Quechua (basic)</p></div></div>
+  </section>
+
+  <!-- ===================== PRESS ===================== -->
+  <section id="press">
+    <h2>Press</h2>
+    <p>In this section, the media portrays my work.</p>
+    <h3>News</h3>
+    <div class="entry"><span class="org">El Trimestral</span><span class="date">Oct 30, 2025</span>
+      <div class="desc"><p>UNC Anthropology Ph.D. student Brenda Isabel Murrugarra Retamozo spoke at the Internet Governance Forum Paraguay 2025. <a class="link" href="https://mcusercontent.com/ec0a25e6fe23144251bc54c0c/files/270c9752-858e-9a7a-d245-1a0d7a1996ec/lsp_newsletter_october_2025.pdf">Read ↗</a></p></div></div>
+    <div class="entry"><span class="org">La Verdad del Pueblo</span><span class="date">Aug 11, 2025</span>
+      <div class="desc"><p>From Trujillo to the world: the inspiring story of Brenda Murrugarra. <a class="link" href="https://laverdaddelpueblo.com/2025/08/11/de-trujillo-al-mundo-la-historia-inspiradora-de-brenda-murrugarra/">Read ↗</a></p></div></div>
+    <div class="entry"><span class="org">Universidad César Vallejo</span><span class="date">Jul 10, 2025</span>
+      <div class="desc"><p>“There are no limits”: the phrase that propelled Vallejiana Brenda Murrugarra to the pinnacle of professional success. <a class="link" href="https://www.ucv.edu.pe/noticias-general/frase-impulso-a-brenda-murrugarra-a-la-cima">Read ↗</a></p></div></div>
+    <div class="entry"><span class="org">DELATORRE.AI</span><span class="date">Aug 5, 2024</span>
+      <div class="desc"><p>ICT and AI in the learning of students with ASD: Systematic review and its educational relevance. <a class="link" href="https://delatorre.ai/tic-y-ia-en-el-aprendizaje-de-estudiantes-con-tea-revision-sistematica-y-su-relevancia-educativa/">Read ↗</a></p></div></div>
+    <div class="entry"><span class="org">COLEX</span><span class="date">Apr 4, 2024</span>
+      <div class="desc"><p>Colex Publishing presents essential work on Neuro-Rights and Artificial Intelligence. <a class="link" href="https://www.colex.es/noticias/neuroderechos-y-era-digital-editorial-colex-lanza-libro-clave-proteccion-mente-humana-33420">Read ↗</a></p></div></div>
+    <div class="entry"><span class="org">Universidad César Vallejo</span><span class="date">Sep 30, 2023</span>
+      <div class="desc"><p>UCV Pride! Brenda Murrugarra, the distinguished Law graduate, publishes her fourth book. <a class="link" href="https://www.ucv.edu.pe/noticias/orgullo-ucv-brenda-murrugarra-destacada-egresada-de-derecho-publica-su-cuarto-libro/">Read ↗</a></p></div></div>
+    <div class="entry"><span class="org">Ernesto Jara</span><span class="date">Apr 21, 2023</span>
+      <div class="desc"><p>Young student represents Peru at the Community Engagement Exchange Program (CEE), in the United States. <a class="link" href="https://www.ernestojerardo.com/2023/04/joven-estudiante-representa-al-peru-en-el-community-engagement-exchange-program-cee-en-estados-unidos/">Read ↗</a></p></div></div>
+    <div class="entry"><span class="org">Esfera Radio</span><span class="date">Apr 17, 2023</span>
+      <div class="desc"><p>UCV student to represent Peru in leadership program in the US after winning fellowship among thousands of participants. <a class="link" href="https://esferaradio.net/notice/20230417150205_estudiante-de-la-ucv-representara-al-peru-en-programa-de-liderazgo-en-eua-tras-ser-becada-entre-miles-de-participantes">Read ↗</a></p></div></div>
+    <div class="entry"><span class="org">Universidad César Vallejo</span><span class="date">Apr 16, 2023</span>
+      <div class="desc"><p>UCV student will represent Peru in a leadership program in the USA after being awarded a scholarship among thousands of participants. <a class="link" href="https://www.ucv.edu.pe/noticias/estudiante-de-la-ucv-representara-al-peru-en-programa-de-liderazgo-en-eua-tras-ser-becada-entre-miles-de-participantes">Read ↗</a></p></div></div>
+    <div class="entry"><span class="org">COLEX</span><span class="date">Mar 15, 2023</span>
+      <div class="desc"><p>Colex publishes “Issues in Public Administration: Perspectives for the Development of the Peruvian State”. <a class="link" href="https://www.colex.es/noticias/colex-publica-temas-gestion-publica:-perspectivas-desarrollo-estado-peruano-32155">Read ↗</a></p></div></div>
+    <div class="entry"><span class="org">Universidad César Vallejo</span><span class="date">Feb 15, 2023</span>
+      <div class="desc"><p>Young Peruvian talent in law and public administration from the UCV publishes her third book. <a class="link" href="https://www.ucv.edu.pe/noticias/joven-talento-peruano-en-derecho-y-gestion-publica-de-la-ucv-publica-su-tercer-libro">Read ↗</a></p></div></div>
+    <div class="entry"><span class="org">Universidad César Vallejo</span><span class="date">Jun 9, 2022</span>
+      <div class="desc"><p>UCV Law graduate published a book with a Spanish publisher. <a class="link" href="https://www.ucv.edu.pe/noticias/egresada-de-derecho-de-la-ucv-publico-libro-en-editorial-espanola">Read ↗</a></p></div></div>
+
+    <h3>Videos</h3>
+    <div class="entry"><span class="org">Universidad César Vallejo — From never dreaming of college to a PhD in the USA</span><span class="date">Jul 10, 2025</span>
+      <div class="desc"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/4g9heS8OnII?rel=0&amp;start=11" title="From never dreaming of college to a PhD in the USA" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div></div></div>
+    <div class="entry"><span class="org">Universidad César Vallejo — Vallejiana applied to the course ‘Deliberations for social change’ at Harvard</span><span class="date">Aug 22, 2019</span>
+      <div class="desc"><p><a href="https://www.facebook.com/watch/?v=361200621496355">Watch on Facebook ↗</a></p></div></div>
+  </section>
+
+  <!-- ===================== CERTIFICATES ===================== -->
+  <section id="certificates">
+    <h2>Certificates</h2>
+    <p>In this section, I demonstrate how I have enhanced my knowledge by accumulating certificates in various technology and leadership-related fields.</p>
+    <a class="btn" href="https://drive.google.com/file/d/17xHzgNyOHXnOBravIoh0QYOM1GMNl45q/view">View all certificates ↗</a>
+    <iframe class="doc" src="https://drive.google.com/file/d/17xHzgNyOHXnOBravIoh0QYOM1GMNl45q/preview" title="Certificates" loading="lazy"></iframe>
+    <details>
+      <summary>Selected coursework</summary>
+      <ul>
+        <li>AI Foundations – Ethics, Governance &amp; Prompting; AI for Operations, Admin &amp; Planning (PoliSync)</li>
+        <li>Human Research: Social and Behavioral Research (CITI Program)</li>
+        <li>AI and Indigenous Perspectives (CIFAR)</li>
+        <li>What the Internet Needs to Thrive; Internet Security, Privacy, and Digital Footprints (Internet Society)</li>
+        <li>Principles of Responsible AI; The History of Responsible AI; Operationalizing AI Governance; Governing Agentic AI Systems (All Tech Is Human)</li>
+        <li>AI and Career Empowerment; Introduction to the Data Science Landscape (University of Maryland)</li>
+        <li>Future of AI (BlueDot Impact)</li>
+        <li>Operationalizing Ethics in AI; AI Fairness in Social Media; Assessing and Mitigating Bias and Discrimination in AI (The Alan Turing Institute)</li>
+        <li>AI Fundamentals, AI and Accessibility, Generative AI, Responsible AI (Microsoft – Durban University of Technology)</li>
+        <li>Generative AI for Educators (Google)</li>
+        <li>Network Security; Network Management; Internet Governance in LAC (LACNIC)</li>
+        <li>Empowering Educators for the Next Digital Decade (European Schoolnet Academy)</li>
+        <li>CEE Leadership and Civic Engagement Academy (George Mason University)</li>
+        <li>21st-Century Teaching &amp; Learning: Data Science (Stanford Center for Professional Development)</li>
+        <li>Introduction to Artificial Intelligence: Machine Learning and Neural Networks (University of Salamanca)</li>
+        <li>JuryX: Deliberations for Social Change (Harvard)</li>
+        <li>Several courses on AI, data science, digital safety and productivity (Google, Santander Open Academy)</li>
+      </ul>
+    </details>
+  </section>
+
+  <!-- ===================== CV ===================== -->
+  <section id="cv">
+    <h2>CV</h2>
+    <p>In this section, my CV outlines my accomplishments over the years.</p>
+    <a class="btn" href="cv.pdf">Download CV (PDF)</a>
+    <iframe class="doc" src="cv.pdf" title="Curriculum Vitae" loading="lazy"></iframe>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="entry"><span class="org">Google Scholar</span><span class="date"></span>
+      <div class="desc"><p><a href="https://scholar.google.com/citations?user=-GPLwLwAAAAJ&amp;hl=es">Brenda Isabel Murrugarra Retamozo ↗</a></p></div></div>
+    <div class="entry"><span class="org">ResearchGate</span><span class="date"></span>
+      <div class="desc"><p><a href="https://www.researchgate.net/profile/Brenda-Isabel-Murrugarra-Retamozo">Brenda Isabel Murrugarra Retamozo ↗</a></p></div></div>
+    <div class="entry"><span class="org">ORCID</span><span class="date"></span>
+      <div class="desc"><p><a href="https://orcid.org/0000-0001-5057-9768">0000-0001-5057-9768 ↗</a></p></div></div>
+  </section>
+
+</main>
+
+<footer>
+  © <span id="y"></span> Brenda Isabel Murrugarra Retamozo
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
