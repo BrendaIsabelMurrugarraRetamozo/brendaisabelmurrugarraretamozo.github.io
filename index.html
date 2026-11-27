@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="site-version" content="20261127183555">
+  <meta http-equiv="Cache-Control" content="no-cache">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Brenda Isabel Murrugarra Retamozo</title>
   <meta name="description" content="Brenda Isabel Murrugarra Retamozo — Ph.D. Student in Anthropology at UNC Chapel Hill. Research on artificial intelligence, surveillance, privacy, personal data protection and the human rights of migrants.">
@@ -510,6 +512,24 @@
 </footer>
 <script>
   document.getElementById('y').textContent = new Date().getFullYear();
+  // Mantiene la página siempre actualizada (evita ver una versión vieja guardada por el navegador)
+  (function () {
+    var mine = document.querySelector('meta[name="site-version"]').content;
+    function check() {
+      fetch(location.pathname, { cache: 'reload' })
+        .then(function (r) { return r.text(); })
+        .then(function (html) {
+          var m = html.match(/name="site-version" content="([^"]+)"/);
+          var done = false; try { done = sessionStorage.getItem('reloaded-' + (m && m[1])); } catch (e) { done = true; }
+          if (m && m[1] !== mine && !done) {
+            try { sessionStorage.setItem('reloaded-' + m[1], '1'); } catch (e) {}
+            location.reload();
+          }
+        }).catch(function () {});
+    }
+    window.addEventListener('pageshow', function (e) { if (e.persisted) { location.reload(); } });
+    check();
+  })();
   // Foto: prueba varios nombres de archivo comunes
   (function () {
     var img = document.getElementById('photo');
