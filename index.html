@@ -108,6 +108,7 @@
     .video { position: relative; width: 100%; max-width: 720px; aspect-ratio: 16 / 9; margin: 12px 0 6px; overflow: hidden; border-radius: 14px; background: var(--ink); }
     .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
     .doc { width: 100%; height: 780px; border: 1px solid var(--line); border-radius: 14px; margin-top: 18px; background: #fff; }
+    .doc.folder { height: 520px; }
     .btn { display: inline-block; font-size: 14px; font-weight: 500; background: var(--ink); color: #fff; padding: 10px 18px; border-radius: 10px; margin-top: 12px; }
     .btn:hover { text-decoration: none; background: #1d2a48; }
     details { margin-top: 24px; font-size: 16px; max-width: 900px; border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; }
@@ -452,11 +453,13 @@
   <section id="certificates" data-page="certificates">
     <h2>Certificates</h2>
     <p>In this section, I demonstrate how I have enhanced my knowledge by accumulating certificates in various technology and leadership-related fields.</p>
-    <div class="contact" style="margin-top:18px">
-      <a class="primary" href="https://drive.google.com/drive/folders/1QfyZPtEwNxJmMACM76s2gnwFrzYA-GFq?usp=drive_link">Online course certificates</a>
-      <a href="https://drive.google.com/drive/folders/1xFDPjZnjNKTqPD_VJ57pL2Gf0xuflCVo?usp=drive_link">Peer review certificates</a>
-    </div>
-    <iframe class="doc" src="https://drive.google.com/embeddedfolderview?id=1QfyZPtEwNxJmMACM76s2gnwFrzYA-GFq#grid" title="Online course certificates" loading="lazy"></iframe>
+    <h3>Online courses</h3>
+    <a class="btn" href="https://drive.google.com/drive/folders/1QfyZPtEwNxJmMACM76s2gnwFrzYA-GFq?usp=drive_link">Open online course certificates</a>
+    <iframe class="doc folder" src="https://drive.google.com/embeddedfolderview?id=1QfyZPtEwNxJmMACM76s2gnwFrzYA-GFq#grid" title="Online course certificates" loading="lazy"></iframe>
+
+    <h3>Peer review</h3>
+    <a class="btn" href="https://drive.google.com/drive/folders/1xFDPjZnjNKTqPD_VJ57pL2Gf0xuflCVo?usp=drive_link">Open peer review certificates</a>
+    <iframe class="doc folder" src="https://drive.google.com/embeddedfolderview?id=1xFDPjZnjNKTqPD_VJ57pL2Gf0xuflCVo#grid" title="Peer review certificates" loading="lazy"></iframe>
     <details>
       <summary>Selected coursework</summary>
       <ul>
